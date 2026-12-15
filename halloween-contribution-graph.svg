@@ -497,23 +497,7 @@
 <rect x="620" y="44" width="13" height="13" rx="3" fill="#6b2a00"><title>1 contribution on 2026-08-24</title></rect>
 <rect x="620" y="60" width="13" height="13" rx="3" fill="#b83e00"><title>3 contributions on 2026-08-25</title></rect>
 <rect x="620" y="76" width="13" height="13" rx="3" fill="#b83e00"><title>3 contributions on 2026-08-26</title></rect>
-<rect x="620" y="92" width="13" height="13" rx="3" fill="#2b1405"/>
-<g transform="translate(626.5,98.5)">
-<g class="pop" style="animation-delay:0.93s">
-<g class="bob" style="animation-delay:1.68s">
-<g transform="scale(0.6392) translate(-12,-12)">
-<title>5 contributions on 2026-08-27</title>
-<circle cx="12" cy="13.5" r="11.5" fill="#ff7a10" opacity="0.30"/>
-<ellipse cx="12" cy="13.6" rx="9.4" ry="8.5" fill="#ff9500"/>
-<path d="M7.4 6.8 Q5 13.6 7.4 20.4" stroke="#c25a00" stroke-width="1.2" fill="none" opacity=".85"/>
-<path d="M16.6 6.8 Q19 13.6 16.6 20.4" stroke="#c25a00" stroke-width="1.2" fill="none" opacity=".85"/>
-<path d="M12 5.2 Q12 13.6 12 22" stroke="#c25a00" stroke-width="1.1" fill="none" opacity=".6"/>
-<path d="M11.2 5.6 q0.2 -2.2 2.3 -2.6" stroke="#4caf50" stroke-width="2" fill="none" stroke-linecap="round"/>
-<path d="M7.2 12.4 L10.7 9.8 L11 13.6 Z" fill="#1a0a00"/>
-<path d="M16.8 12.4 L13.3 9.8 L13 13.6 Z" fill="#1a0a00"/>
-<path d="M7.6 16.9 L9.3 15.5 L10.7 16.9 L12 15.5 L13.3 16.9 L14.7 15.5 L16.4 16.9" stroke="#1a0a00" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
-<ellipse cx="8.6" cy="9" rx="2.2" ry="1.3" fill="#ffd08a" opacity=".5"/>
-</g></g></g></g>
+<rect x="620" y="92" width="13" height="13" rx="3" fill="#ff9500" filter="url(#glow)"><title>5 contributions on 2026-08-27</title></rect>
 <rect x="620" y="108" width="13" height="13" rx="3" fill="#f66100" filter="url(#glow)"><title>4 contributions on 2026-08-28</title></rect>
 <rect x="620" y="124" width="13" height="13" rx="3" fill="#6b2a00"><title>1 contribution on 2026-08-29</title></rect>
 <rect x="636" y="28" width="13" height="13" rx="3" fill="#6b2a00"><title>2 contributions on 2026-08-30</title></rect>
@@ -521,8 +505,8 @@
 <rect x="636" y="60" width="13" height="13" rx="3" fill="#6b2a00"><title>2 contributions on 2026-09-01</title></rect>
 <rect x="636" y="76" width="13" height="13" rx="3" fill="#2b1405"/>
 <g transform="translate(642.5,82.5)">
-<g class="pop" style="animation-delay:0.99s">
-<g class="bob" style="animation-delay:1.74s">
+<g class="pop" style="animation-delay:0.93s">
+<g class="bob" style="animation-delay:1.68s">
 <g transform="scale(0.6392) translate(-12,-12)">
 <title>5 contributions on 2026-09-02</title>
 <circle cx="12" cy="13.5" r="11.5" fill="#ff7a10" opacity="0.30"/>
@@ -544,8 +528,8 @@
 <rect x="652" y="60" width="13" height="13" rx="3" fill="#6b2a00"><title>2 contributions on 2026-09-08</title></rect>
 <rect x="652" y="76" width="13" height="13" rx="3" fill="#2b1405"/>
 <g transform="translate(658.5,82.5)">
-<g class="pop" style="animation-delay:1.05s">
-<g class="bob" style="animation-delay:1.8s">
+<g class="pop" style="animation-delay:0.99s">
+<g class="bob" style="animation-delay:1.74s">
 <g transform="scale(0.6392) translate(-12,-12)">
 <title>6 contributions on 2026-09-09</title>
 <circle cx="12" cy="13.5" r="11.5" fill="#ff7a10" opacity="0.30"/>
@@ -566,8 +550,8 @@
 <rect x="668" y="44" width="13" height="13" rx="3" fill="#b83e00"><title>3 contributions on 2026-09-14</title></rect>
 <rect x="668" y="60" width="13" height="13" rx="3" fill="#2b1405"/>
 <g transform="translate(674.5,66.5)">
-<g class="pop" style="animation-delay:1.11s">
-<g class="bob" style="animation-delay:1.86s">
+<g class="pop" style="animation-delay:1.05s">
+<g class="bob" style="animation-delay:1.8s">
 <g transform="scale(0.6392) translate(-12,-12)">
 <title>5 contributions on 2026-09-15</title>
 <circle cx="12" cy="13.5" r="11.5" fill="#ff7a10" opacity="0.30"/>
@@ -584,8 +568,8 @@
 <rect x="668" y="76" width="13" height="13" rx="3" fill="#f66100" filter="url(#glow)"><title>4 contributions on 2026-09-16</title></rect>
 <rect x="668" y="92" width="13" height="13" rx="3" fill="#2b1405"/>
 <g transform="translate(674.5,98.5)">
-<g class="pop" style="animation-delay:1.17s">
-<g class="bob" style="animation-delay:1.92s">
+<g class="pop" style="animation-delay:1.11s">
+<g class="bob" style="animation-delay:1.86s">
 <g transform="scale(0.6392) translate(-12,-12)">
 <title>6 contributions on 2026-09-17</title>
 <circle cx="12" cy="13.5" r="11.5" fill="#ff7a10" opacity="0.30"/>
@@ -601,8 +585,8 @@
 </g></g></g></g>
 <rect x="668" y="108" width="13" height="13" rx="3" fill="#2b1405"/>
 <g transform="translate(674.5,114.5)">
-<g class="pop" style="animation-delay:1.23s">
-<g class="bob" style="animation-delay:1.98s">
+<g class="pop" style="animation-delay:1.17s">
+<g class="bob" style="animation-delay:1.92s">
 <g transform="scale(0.6392) translate(-12,-12)">
 <title>5 contributions on 2026-09-18</title>
 <circle cx="12" cy="13.5" r="11.5" fill="#ff7a10" opacity="0.30"/>
@@ -626,8 +610,8 @@
 <rect x="684" y="124" width="13" height="13" rx="3" fill="#6b2a00"><title>1 contribution on 2026-09-26</title></rect>
 <rect x="700" y="28" width="13" height="13" rx="3" fill="#2b1405"/>
 <g transform="translate(706.5,34.5)">
-<g class="pop" style="animation-delay:1.29s">
-<g class="bob" style="animation-delay:2.04s">
+<g class="pop" style="animation-delay:1.23s">
+<g class="bob" style="animation-delay:1.98s">
 <g transform="scale(0.6392) translate(-12,-12)">
 <title>5 contributions on 2026-09-27</title>
 <circle cx="12" cy="13.5" r="11.5" fill="#ff7a10" opacity="0.30"/>
@@ -643,8 +627,8 @@
 </g></g></g></g>
 <rect x="700" y="44" width="13" height="13" rx="3" fill="#2b1405"/>
 <g transform="translate(706.5,50.5)">
-<g class="pop" style="animation-delay:1.35s">
-<g class="bob" style="animation-delay:2.1s">
+<g class="pop" style="animation-delay:1.29s">
+<g class="bob" style="animation-delay:2.04s">
 <g transform="scale(0.6392) translate(-12,-12)">
 <title>5 contributions on 2026-09-28</title>
 <circle cx="12" cy="13.5" r="11.5" fill="#ff7a10" opacity="0.30"/>
@@ -662,8 +646,8 @@
 <rect x="700" y="76" width="13" height="13" rx="3" fill="#f66100" filter="url(#glow)"><title>4 contributions on 2026-09-30</title></rect>
 <rect x="700" y="92" width="13" height="13" rx="3" fill="#2b1405"/>
 <g transform="translate(706.5,98.5)">
-<g class="pop" style="animation-delay:1.41s">
-<g class="bob" style="animation-delay:2.16s">
+<g class="pop" style="animation-delay:1.35s">
+<g class="bob" style="animation-delay:2.1s">
 <g transform="scale(0.6392) translate(-12,-12)">
 <title>13 contributions on 2026-10-01</title>
 <circle cx="12" cy="13.5" r="11.5" fill="#ff7a10" opacity="0.30"/>
@@ -684,8 +668,8 @@
 <rect x="716" y="60" width="13" height="13" rx="3" fill="#6b2a00"><title>2 contributions on 2026-10-06</title></rect>
 <rect x="716" y="76" width="13" height="13" rx="3" fill="#2b1405"/>
 <g transform="translate(722.5,82.5)">
-<g class="pop" style="animation-delay:1.47s">
-<g class="bob" style="animation-delay:2.22s">
+<g class="pop" style="animation-delay:1.41s">
+<g class="bob" style="animation-delay:2.16s">
 <g transform="scale(0.6392) translate(-12,-12)">
 <title>5 contributions on 2026-10-07</title>
 <circle cx="12" cy="13.5" r="11.5" fill="#ff7a10" opacity="0.30"/>
@@ -702,8 +686,8 @@
 <rect x="716" y="92" width="13" height="13" rx="3" fill="#b83e00"><title>3 contributions on 2026-10-08</title></rect>
 <rect x="716" y="108" width="13" height="13" rx="3" fill="#2b1405"/>
 <g transform="translate(722.5,114.5)">
-<g class="pop" style="animation-delay:1.53s">
-<g class="bob" style="animation-delay:2.28s">
+<g class="pop" style="animation-delay:1.47s">
+<g class="bob" style="animation-delay:2.22s">
 <g transform="scale(0.6392) translate(-12,-12)">
 <title>6 contributions on 2026-10-09</title>
 <circle cx="12" cy="13.5" r="11.5" fill="#ff7a10" opacity="0.30"/>
@@ -724,8 +708,8 @@
 <rect x="732" y="76" width="13" height="13" rx="3" fill="#b83e00"><title>3 contributions on 2026-10-14</title></rect>
 <rect x="732" y="92" width="13" height="13" rx="3" fill="#2b1405"/>
 <g transform="translate(738.5,98.5)">
-<g class="pop" style="animation-delay:1.59s">
-<g class="bob" style="animation-delay:2.34s">
+<g class="pop" style="animation-delay:1.53s">
+<g class="bob" style="animation-delay:2.28s">
 <g transform="scale(0.6392) translate(-12,-12)">
 <title>6 contributions on 2026-10-15</title>
 <circle cx="12" cy="13.5" r="11.5" fill="#ff7a10" opacity="0.30"/>
@@ -744,8 +728,8 @@
 <rect x="748" y="28" width="13" height="13" rx="3" fill="#f66100" filter="url(#glow)"><title>4 contributions on 2026-10-18</title></rect>
 <rect x="748" y="44" width="13" height="13" rx="3" fill="#2b1405"/>
 <g transform="translate(754.5,50.5)">
-<g class="pop" style="animation-delay:1.65s">
-<g class="bob" style="animation-delay:2.4s">
+<g class="pop" style="animation-delay:1.59s">
+<g class="bob" style="animation-delay:2.34s">
 <g transform="scale(0.6392) translate(-12,-12)">
 <title>6 contributions on 2026-10-19</title>
 <circle cx="12" cy="13.5" r="11.5" fill="#ff7a10" opacity="0.30"/>
@@ -761,8 +745,8 @@
 </g></g></g></g>
 <rect x="748" y="60" width="13" height="13" rx="3" fill="#2b1405"/>
 <g transform="translate(754.5,66.5)">
-<g class="pop" style="animation-delay:1.71s">
-<g class="bob" style="animation-delay:2.46s">
+<g class="pop" style="animation-delay:1.65s">
+<g class="bob" style="animation-delay:2.4s">
 <g transform="scale(0.6392) translate(-12,-12)">
 <title>5 contributions on 2026-10-20</title>
 <circle cx="12" cy="13.5" r="11.5" fill="#ff7a10" opacity="0.30"/>
@@ -791,8 +775,8 @@
 <rect x="780" y="44" width="13" height="13" rx="3" fill="#b83e00"><title>3 contributions on 2026-11-02</title></rect>
 <rect x="780" y="60" width="13" height="13" rx="3" fill="#2b1405"/>
 <g transform="translate(786.5,66.5)">
-<g class="pop" style="animation-delay:1.77s">
-<g class="bob" style="animation-delay:2.52s">
+<g class="pop" style="animation-delay:1.71s">
+<g class="bob" style="animation-delay:2.46s">
 <g transform="scale(0.6392) translate(-12,-12)">
 <title>16 contributions on 2026-11-03</title>
 <circle cx="12" cy="13.5" r="11.5" fill="#ff7a10" opacity="0.30"/>
@@ -808,8 +792,8 @@
 </g></g></g></g>
 <rect x="780" y="76" width="13" height="13" rx="3" fill="#2b1405"/>
 <g transform="translate(786.5,82.5)">
-<g class="pop" style="animation-delay:1.83s">
-<g class="bob" style="animation-delay:2.58s">
+<g class="pop" style="animation-delay:1.77s">
+<g class="bob" style="animation-delay:2.52s">
 <g transform="scale(0.6392) translate(-12,-12)">
 <title>7 contributions on 2026-11-04</title>
 <circle cx="12" cy="13.5" r="11.5" fill="#ff7a10" opacity="0.30"/>
@@ -843,8 +827,8 @@
 <rect x="828" y="28" width="13" height="13" rx="3" fill="#b83e00"><title>3 contributions on 2026-11-22</title></rect>
 <rect x="828" y="44" width="13" height="13" rx="3" fill="#2b1405"/>
 <g transform="translate(834.5,50.5)">
-<g class="pop" style="animation-delay:1.89s">
-<g class="bob" style="animation-delay:2.64s">
+<g class="pop" style="animation-delay:1.83s">
+<g class="bob" style="animation-delay:2.58s">
 <g transform="scale(0.6392) translate(-12,-12)">
 <title>6 contributions on 2026-11-23</title>
 <circle cx="12" cy="13.5" r="11.5" fill="#ff7a10" opacity="0.30"/>
@@ -862,8 +846,8 @@
 <rect x="828" y="76" width="13" height="13" rx="3" fill="#b83e00"><title>3 contributions on 2026-11-25</title></rect>
 <rect x="828" y="92" width="13" height="13" rx="3" fill="#2b1405"/>
 <g transform="translate(834.5,98.5)">
-<g class="pop" style="animation-delay:1.95s">
-<g class="bob" style="animation-delay:2.7s">
+<g class="pop" style="animation-delay:1.89s">
+<g class="bob" style="animation-delay:2.64s">
 <g transform="scale(0.6392) translate(-12,-12)">
 <title>6 contributions on 2026-11-26</title>
 <circle cx="12" cy="13.5" r="11.5" fill="#ff7a10" opacity="0.30"/>
@@ -888,8 +872,8 @@
 <rect x="844" y="124" width="13" height="13" rx="3" fill="#f66100" filter="url(#glow)"><title>4 contributions on 2026-12-05</title></rect>
 <rect x="860" y="28" width="13" height="13" rx="3" fill="#2b1405"/>
 <g transform="translate(866.5,34.5)">
-<g class="pop" style="animation-delay:2.01s">
-<g class="bob" style="animation-delay:2.76s">
+<g class="pop" style="animation-delay:1.95s">
+<g class="bob" style="animation-delay:2.7s">
 <g transform="scale(0.6392) translate(-12,-12)">
 <title>5 contributions on 2026-12-06</title>
 <circle cx="12" cy="13.5" r="11.5" fill="#ff7a10" opacity="0.30"/>
@@ -905,8 +889,8 @@
 </g></g></g></g>
 <rect x="860" y="44" width="13" height="13" rx="3" fill="#2b1405"/>
 <g transform="translate(866.5,50.5)">
-<g class="pop" style="animation-delay:0.17s">
-<g class="bob" style="animation-delay:0.92s">
+<g class="pop" style="animation-delay:2.01s">
+<g class="bob" style="animation-delay:2.76s">
 <g transform="scale(0.6392) translate(-12,-12)">
 <title>7 contributions on 2026-12-07</title>
 <circle cx="12" cy="13.5" r="11.5" fill="#ff7a10" opacity="0.30"/>
@@ -925,8 +909,8 @@
 <rect x="860" y="92" width="13" height="13" rx="3" fill="#f66100" filter="url(#glow)"><title>4 contributions on 2026-12-10</title></rect>
 <rect x="860" y="108" width="13" height="13" rx="3" fill="#2b1405"/>
 <g transform="translate(866.5,114.5)">
-<g class="pop" style="animation-delay:0.23s">
-<g class="bob" style="animation-delay:0.98s">
+<g class="pop" style="animation-delay:0.17s">
+<g class="bob" style="animation-delay:0.92s">
 <g transform="scale(0.6392) translate(-12,-12)">
 <title>9 contributions on 2026-12-11</title>
 <circle cx="12" cy="13.5" r="11.5" fill="#ff7a10" opacity="0.30"/>
@@ -942,7 +926,24 @@
 </g></g></g></g>
 <rect x="860" y="124" width="13" height="13" rx="3" fill="#6b2a00"><title>1 contribution on 2026-12-12</title></rect>
 <rect x="876" y="28" width="13" height="13" rx="3" fill="#6b2a00"><title>1 contribution on 2026-12-13</title></rect>
-<rect x="876" y="44" width="13" height="13" rx="3" fill="#f66100" filter="url(#glow)"><title>4 contributions on 2026-12-14</title></rect>
+<rect x="876" y="44" width="13" height="13" rx="3" fill="#2b1405"/>
+<g transform="translate(882.5,50.5)">
+<g class="pop" style="animation-delay:0.23s">
+<g class="bob" style="animation-delay:0.98s">
+<g transform="scale(0.6392) translate(-12,-12)">
+<title>6 contributions on 2026-12-14</title>
+<circle cx="12" cy="13.5" r="11.5" fill="#ff7a10" opacity="0.30"/>
+<ellipse cx="12" cy="13.6" rx="9.4" ry="8.5" fill="#ff9500"/>
+<path d="M7.4 6.8 Q5 13.6 7.4 20.4" stroke="#c25a00" stroke-width="1.2" fill="none" opacity=".85"/>
+<path d="M16.6 6.8 Q19 13.6 16.6 20.4" stroke="#c25a00" stroke-width="1.2" fill="none" opacity=".85"/>
+<path d="M12 5.2 Q12 13.6 12 22" stroke="#c25a00" stroke-width="1.1" fill="none" opacity=".6"/>
+<path d="M11.2 5.6 q0.2 -2.2 2.3 -2.6" stroke="#4caf50" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M7.2 12.4 L10.7 9.8 L11 13.6 Z" fill="#1a0a00"/>
+<path d="M16.8 12.4 L13.3 9.8 L13 13.6 Z" fill="#1a0a00"/>
+<path d="M7.6 16.9 L9.3 15.5 L10.7 16.9 L12 15.5 L13.3 16.9 L14.7 15.5 L16.4 16.9" stroke="#1a0a00" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="8.6" cy="9" rx="2.2" ry="1.3" fill="#ffd08a" opacity=".5"/>
+</g></g></g></g>
+<rect x="876" y="60" width="13" height="13" rx="3" fill="#6b2a00"><title>1 contribution on 2026-12-15</title></rect>
 <text x="44" y="165" fill="#8b949e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif" font-size="10">Less</text>
 <rect x="78" y="155" width="13" height="13" rx="3" fill="#1c2129"/>
 <rect x="94" y="155" width="13" height="13" rx="3" fill="#6b2a00"/>
@@ -950,7 +951,7 @@
 <rect x="126" y="155" width="13" height="13" rx="3" fill="#f66100"/>
 <rect x="142" y="155" width="13" height="13" rx="3" fill="#ff9500"/>
 <text x="162" y="165" fill="#8b949e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif" font-size="10">More</text>
-<text x="889" y="165" fill="#ff7a18" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif" font-size="11" font-weight="600" text-anchor="end">Total Contribution : 1,018 in 2026</text>
+<text x="889" y="165" fill="#ff7a18" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif" font-size="11" font-weight="600" text-anchor="end">Total Contribution : 1,021 in 2026</text>
 <circle cx="309" cy="65" r="1.0" fill="#ffb066" opacity="0.2" class="s" style="animation-delay:3.6s"/>
 <circle cx="865" cy="136" r="0.6" fill="#ffb066" opacity="0.2" class="s" style="animation-delay:2.6s"/>
 <circle cx="726" cy="46" r="0.6" fill="#ffb066" opacity="0.2" class="s" style="animation-delay:2.6s"/>
